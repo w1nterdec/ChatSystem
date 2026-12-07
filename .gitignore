@@ -1,0 +1,26 @@
+# 编译输出
+out/
+*.class
+
+# 数据库文件（含 SQLite WAL 模式产生的临时文件）
+*.db
+*.db-wal
+*.db-shm
+
+# 接收的文件副本
+received_files/
+
+# SQLite 驱动 jar（体积大，请自行下载）
+lib/*.jar
+
+# IDE 文件
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# 系统文件
+Thumbs.db
+.DS_Store
